@@ -3,5 +3,5 @@ window.TAQSEEMA_CONFIG = {
   windowsUrl: 'https://github.com/Zaid-AK1/taqseema/releases/download/v1.0.0/Taqseema-Setup.exe',
   androidUrl: '',
   iosUrl: '',
-  supportEmail: 'zaidak237@gmail.com'
+  supportEmail: 'zaidakstudio@gmail.com'
 };
